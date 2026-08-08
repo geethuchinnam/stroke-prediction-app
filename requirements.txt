@@ -1,5 +1,5 @@
-streamlit
-pandas
-numpy
+streamlit==1.61.1
+pandas==2.2.3
+numpy==2.2.6
 scikit-learn
 joblib
